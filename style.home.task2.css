@@ -1,0 +1,466 @@
+.box{
+    background-color: #F9F9F9;
+    font-family: sans-serif;
+    color: #0F241D;
+}
+.box1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 100px;
+    border-bottom: 1px solid #E4E4E4;
+}
+.box2{
+    margin: 20px 0;
+    font-size: 24px;
+    color: #0F241D;
+}
+.box3{
+    color: #69B99D;
+}
+.box4{
+    display: flex;
+    gap: 32px;
+    font-size: 16px;
+}
+.box5{
+    margin: 0;
+    padding: 26px 0;
+    color: #69B99D;
+    border-bottom: 2px solid #69B99D;
+}
+.box6{
+    margin: 0;
+    padding: 26px 0;
+    color: #0F241D;
+}
+.box7{
+    display: none;
+    margin: 0;
+    font-size: 28px;
+    color: #69B99D;
+}
+.box8{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 90px 100px 120px 100px;
+    gap: 50px;
+}
+.box9{
+    width: 400px;
+}
+.box10{
+    margin: 0 0 16px 0;
+    font-size: 38px;
+    line-height: 1.3;
+    color: #0F241D;
+}
+.box11{
+    margin: 0 0 28px 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #767676;
+}
+.box12{
+    background-color: #69B99D;
+    color: white;
+    border: none;
+    padding: 15px 32px;
+    font-size: 16px;
+    border-radius: 4px;
+}
+.box13{
+    position: relative;
+    width: 560px;
+    height: 375px;
+}
+.box14{
+    position: absolute;
+    top: -45px;
+    right: -45px;
+    width: 560px;
+    height: 375px;
+    background-color: #CCF4E6;
+    border-radius: 4px;
+    z-index: 1;
+}
+.box15{
+    position: relative;
+    width: 560px;
+    height: 375px;
+    border-radius: 4px;
+    z-index: 2;
+}
+.box16{
+    height: 1px;
+    background-color: #E4E4E4;
+}
+.box17{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 110px 100px;
+    gap: 64px;
+    background-color: white;
+}
+.box18{
+    position: relative;
+    width: 520px;
+    height: 360px;
+}
+.box19{
+    position: absolute;
+    top: -35px;
+    left: -50px;
+    width: 520px;
+    height: 360px;
+    background-color: #CCF4E6;
+    border-radius: 4px;
+    z-index: 1;
+}
+.box20{
+    position: relative;
+    width: 520px;
+    height: 360px;
+    border-radius: 4px;
+    z-index: 2;
+}
+.box21{
+    width: 540px;
+}
+.box22{
+    margin: 0 0 16px 0;
+    font-size: 36px;
+    color: #0F241D;
+}
+.box23{
+    margin: 0 0 16px 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #767676;
+}
+.box24{
+    padding: 100px 100px;
+    text-align: center;
+    background-color: #F9F9F9;
+}
+.box25{
+    margin: 0 0 12px 0;
+    font-size: 36px;
+    color: #0F241D;
+}
+.box26{
+    margin: 0 auto 64px auto;
+    width: 520px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #0F241D;
+}
+.box27{
+    color: #69B99D;
+    font-weight: bold;
+}
+.box28{
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+.box29{
+    background-color: #F9F9F9;
+    width: 300px;
+    padding: 58px 32px;
+    border-bottom: 4px solid #69B99D;
+    box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 4px;
+    text-align: center;
+}
+.box30{
+    width: 80px;
+    height: 80px;
+    margin-bottom: 24px;
+}
+.box31{
+    margin: 0 0 12px 0;
+    font-size: 24px;
+    color: #0F241D;
+}
+.box32{
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #767676;
+}
+.box33{
+    padding: 100px 100px;
+    background-color: white;
+    text-align: center;
+}
+.box34{
+    margin: 0 auto 64px auto;
+    width: 480px;
+    font-size: 36px;
+    line-height: 1.3;
+    color: #0F241D;
+}
+.box35{
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+.box36{
+    width: 480px;
+    padding: 52px;
+    background-color: white;
+    box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 4px;
+    text-align: left;
+}
+.box37{
+    margin: 0 0 24px 0;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #0F241D;
+}
+.box38{
+    font-size: 36px;
+    color: #69B99D;
+    line-height: 0;
+    margin-right: 4px;
+}
+.box39{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.box40{
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+.box41{
+    margin: 0;
+    font-size: 16px;
+    color: #767676;
+}
+.box43{
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 40px;
+}
+.box44{
+    width: 12px;
+    height: 12px;
+    background-color: #69B99D;
+    border-radius: 50%;
+}
+.box45{
+    width: 12px;
+    height: 12px;
+    background-color: #E4E4E4;
+    border-radius: 50%;
+}
+.box46{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 120px;
+    background-color: #F9F9F9;
+}
+.box47{
+    width: 400px;
+}
+.box48{
+    margin: 0 0 16px 0;
+    font-size: 36px;
+    line-height: 1.3;
+    color: #0F241D;
+}
+.box49{
+    margin: 0 0 28px 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #767676;
+}
+.box50{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #69B99D;
+    color: white;
+    border: none;
+    padding: 15px 32px;
+    font-size: 16px;
+    border-radius: 4px;
+}
+.box51{
+    width: 20px;
+    height: 20px;
+}
+.box52{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.box53{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.box54{
+    width: 24px;
+    height: 24px;
+}
+.box55{
+    margin: 0;
+    font-size: 16px;
+    color: #767676;
+}
+.box56{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 64px 100px;
+    background-color: #69B99D;
+}
+.box58{
+    padding-bottom: 20px;
+    font-size: 30px;
+    color: #0F241D;
+}
+.box59{
+    color: white;
+}
+.box60{
+    padding-bottom: 10px;
+    font-size: 16px;
+    color: white;
+}
+.box61{
+    display: flex;
+    gap: 32px;
+}
+.box62{
+    width: 24px;
+    height: 24px;
+}
+@media (max-width: 550px){
+    .box1{
+        padding: 16px 24px;
+    }
+    .box4{
+        display: none;
+    }
+    .box7{
+        display: block;
+    }
+    .box8{
+        flex-direction: column-reverse;
+        padding: 50px 24px 64px 24px;
+        text-align: center;
+    }
+    .box9{
+        width: 320px;
+    }
+    .box10{
+        font-size: 30px;
+    }
+    .box13{
+        width: 320px;
+        height: 220px;
+    }
+    .box14{
+        top: -25px;
+        right: -15px;
+        width: 300px;
+        height: 210px;
+    }
+    .box15{
+        width: 320px;
+        height: 220px;
+    }
+    .box17{
+        flex-direction: column;
+        padding: 64px 24px;
+        gap: 36px;
+    }
+    .box18{
+        width: 320px;
+        height: 220px;
+    }
+    .box19{
+        top: -20px;
+        left: -20px;
+        width: 300px;
+        height: 210px;
+    }
+    .box20{
+        width: 320px;
+        height: 220px;
+    }
+    .box21{
+        width: 320px;
+    }
+    .box22{
+        font-size: 30px;
+    }
+    .box24{
+        padding: 64px 24px;
+        text-align: left;
+    }
+    .box25{
+        font-size: 30px;
+    }
+    .box26{
+        width: 320px;
+        margin: 0 0 48px 0;
+    }
+    .box28{
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+    .box29{
+        width: 260px;
+        padding: 48px 24px;
+    }
+    .box33{
+        padding: 64px 24px;
+        text-align: left;
+    }
+    .box34{
+        width: 320px;
+        margin-bottom: 48px;
+        font-size: 30px;
+    }
+    .box35{
+        flex-direction: column;
+        align-items: center;
+    }
+    .box36{
+        width: 270px;
+        padding: 32px 24px;
+    }
+    .box42{
+        display: none;
+    }
+    .box46{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 64px 24px;
+        gap: 48px;
+    }
+    .box47{
+        width: 320px;
+    }
+    .box48{
+        font-size: 30px;
+    }
+    .box56{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 64px 24px;
+        gap: 32px;
+    }
+}
